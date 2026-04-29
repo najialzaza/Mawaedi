@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="app-title">مدير المهام</h1>
+            <div class="controls">
+                <button id="theme-toggle" class="icon-btn"><span class="material-icons-round">dark_mode</span></button>
+                <button id="lang-toggle">English</button>
+            </div>
+        </header>
+
+        <div class="input-section">
+            <div class="main-input">
+                <input type="text" id="task-input" placeholder="ما هي مهمتك القادمة؟">
+                <select id="priority-input">
+                    <option value="low" id="opt-low">منخفضة</option>
+                    <option value="medium" id="opt-med" selected>متوسطة</option>
+                    <option value="high" id="opt-high">عالية</option>
+                </select>
+            </div>
+            <div class="date-section">
+                <div class="date-group">
+                    <label id="lbl-start">البداية:</label>
+                    <input type="date" id="start-date">
+                </div>
+                <div class="date-group">
+                    <label id="lbl-end">النهاية:</label>
+                    <input type="date" id="end-date">
+                </div>
+            </div>
+            <button id="add-btn">
+                <span class="material-icons-round">add_task</span>
+                <span id="add-text">إضافة المهمة</span>
+            </button>
+        </div>
+
+        <ul id="task-list"></ul>
+
+        <footer>
+            <div class="footer-content">
+                <p id="copyright"></p>
+                <div class="social-links">
+                    <a href="#"><span class="material-icons-round">public</span></a>
+                    <a href="#"><span class="material-icons-round">code</span></a>
+                    <a href="#"><span class="material-icons-round">smart_display</span></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
